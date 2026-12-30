@@ -4,7 +4,8 @@
 An interactive sales analytics dashboard built to track **Adventure Works** performance from 2010 to 2014. It analyzes total revenue, profit margins, order volume, customer counts, production costs, and seasonal trends across global sales territories.
 
 ## Dashboard Preview
-![Adventure Works Sales Dashboard](images/dashboard_preview.jpg)
+<img width="1592" height="852" alt="AdventureWork_ Dashboard" src="https://github.com/user-attachments/assets/c945d827-3ac8-4b5c-b6b6-f2814a09975b" />
+
 
 ## Key Metrics & Insights
 * **Overall Performance:** **₹29.4M** in Total Sales across **60,398** Total Orders (**27,659** distinct orders) and **18,484** Total Customers, maintaining a **41.15%** Profit Margin.
